@@ -1,1 +1,4 @@
-node_modules
+node_modules/
+.env
+books-api/node_modules/
+books-api/.env
